@@ -23,8 +23,8 @@ pnpm run build    # сборка в dist/
 - `source-assets/images/GPT/` — исходные GPT-генерации, не попадают в production build
 ## Публикация
 
-- Отдельный клон v2 для `vershina-48.ru`; оригинал `vershina48.ru` остаётся без изменений.
+- Отдельный клон v2 для `chisto48.ru`; оригинал `vershina48.ru` остаётся без изменений.
 - Публикация в Yandex Object Storage выполняется workflow при push в `main`; отдельные Secrets клона настроены.
-- Основной домен сайта — `https://vershina-48.ru`; относительный `base` сохраняет корректную работу GitHub Pages и локальной сборки.
+- Основной домен сайта — `https://chisto48.ru`; относительный `base` сохраняет корректную работу GitHub Pages и локальной сборки.
 - Пока сохранён исходный липецкий счётчик Метрики `111309225`; настройка аналитики нового домена и Вебмастера ещё не завершена.
-- Домен закреплён файлом `public/CNAME`; канонические URL, Open Graph, structured data, robots и sitemap используют `vershina-48.ru`.
+- Домен закреплён файлом `public/CNAME`; канонические URL, Open Graph, structured data, robots и sitemap используют `chisto48.ru`.

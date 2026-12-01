@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://vershina-48.ru/sitemap.xml
+Sitemap: https://chisto48.ru/sitemap.xml
