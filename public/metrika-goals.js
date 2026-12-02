@@ -1,6 +1,6 @@
 (function () {
   function goal(name) {
-    if (typeof window.ym === 'function') window.ym(111309225, 'reachGoal', name);
+    if (typeof window.ym === 'function') window.ym(114825076, 'reachGoal', name);
   }
 
   document.addEventListener('click', function (event) {
